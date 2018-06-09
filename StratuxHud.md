@@ -6,4 +6,4 @@ Using a Raspberry Pi 2, a piece of teleprompter glass, and a Stratux, Stratus, o
 
 Here it is in flight:
 
-![](https://github.com/JohnMarzulli/StratuxHud/blob/performance_updates/media/in_flight.jpg)
+![](https://github.com/JohnMarzulli/StratuxHud/blob/master/media/in_flight.jpg)
