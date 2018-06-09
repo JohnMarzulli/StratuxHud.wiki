@@ -1,4 +1,4 @@
-#Heads Up - For Everyone
+# Heads Up - For Everyone
 
 This is a home-brew project to create a true Heads Up Display using FOSS components.
 
